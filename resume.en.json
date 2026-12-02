@@ -33,15 +33,22 @@
       "position": "Development Manager",
       "startDate": "2025-07",
       "endDate": "",
-      "summary": "I lead a team of 3 developers on the digital content platform, combining management (project planning, requirements analysis, and solution design) with hands-on development.",
+      "summary": "I lead a team of 3 developers on the digital content platform: I led the migration from the legacy CMS (Brightspot, Java 11) to Arc XP and built the new electronic program guide service, combining management (project planning, requirements analysis, and solution design) with hands-on development.",
       "highlights": [
+        "Led the migration of the content platform from Brightspot (legacy CMS, Java 11) to Arc XP (headless SaaS CMS).\n- Migrated [N services] and [N content items] with no downtime on the public site.",
+        "Designed the event-driven architecture (AWS SNS/SQS) that syncs Arc XP and the video provider (MediaStream) in both directions: saving a story syncs video metadata and thumbnails, and new videos are automatically imported as stories.\n- At-least-once delivery with a DomainEvent contract and idempotency key, transactional outbox, and subscription filters by event type.\n- Inbound webhooks signed with HMAC, with each middleware acting as the single gateway to its external API.\n- Sustained volume of [X events/day] at a sync latency of [sync time].",
+        "Designed and built the electronic program guide (EPG) service with Spring Boot 4, Java 21, JPA/Hibernate, Flyway, and MySQL: a single source of truth for channels, schedules, and programs, consumed by the public site and the foundation of EPG Admin.\n- Completed the data migration from the legacy CMS and retired the inherited sync (closed November 2026).\n- Implemented auditing and version history: revisions, restore, optimistic concurrency control, responsible-editor tracking, and configurable retention.",
         "Single-handedly designed and built, in ~3 weeks, 2 middleware services that centralize integration with 2 external service providers, encapsulating credentials and communication complexity, on a new microservices architecture: NestJS, Drizzle, Docker, an AWS SNS/SQS event bus, Fargate deployment, and idempotency, outbox, and resilient-cache patterns.",
+        "Designed the GitLab CI/CD pipelines for the 2 middleware services, a Lambda-exposed event-capture application, and EPG Admin (the new content admin), all integrated via APIs.",
         "Break down complex requirements into simple, actionable tasks and own the team's project planning.",
         "Safeguard code quality and security through code reviews, version upgrades, task automation, and proofs of concept.",
+        "Established cross-repository architecture governance: ADRs and shared conventions for the API contract, lockstep changes across sibling services, and a shared database with per-application prefixes and migration ledger.\n- Arc XP knowledge base built from the support tickets opened with the vendor.",
+        "Drove AI-assisted engineering across the team: an asynchronous AI-agent code review system (opening, addressing, and verifying findings), shared skills and workflows across Claude Code, Codex, and Kiro, and a knowledge graph of the ecosystem's code for navigation and analysis.",
         "Coordinate SEO initiatives, third-party service integrations, module development, and optimization of configurable content services.",
-        "Designed the GitLab CI/CD pipelines for the 2 middleware services, a Lambda-exposed event-capture application, and the new content admin, all integrated via APIs.",
+        "Made the whole ecosystem bootable locally with a single command (Docker Compose + LocalStack: SNS, SQS, S3, Secrets Manager; shared MySQL) and built an in-house mock of the MediaStream API, which the vendor does not offer as a sandbox.",
         "Built internal team tooling on my own initiative: GitHub metrics tracking, Google Lighthouse and CrUX (Chrome UX Report) metrics collectors, deploy-change detection on staging servers, automated AMP page validation, and bundle cleanup of unused resources.",
-        "Stack: Java, JavaScript, TypeScript, NestJS, Drizzle ORM, Docker, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Amazon Bedrock, GitLab CI/CD, LocalStack, CSS"
+        "Automated onboarding: a pipeline generates AI-narrated training videos straight from the real application (Puppeteer, TTS, FFmpeg).",
+        "Stack: Arc XP, Java, Java 21, JavaScript, TypeScript, Spring Boot, JPA/Hibernate, Flyway, MySQL, Amazon RDS, NestJS, Drizzle ORM, Docker, Docker Compose, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Webhooks HMAC, Amazon Bedrock, Puppeteer, FFmpeg, GitLab CI/CD, LocalStack, CSS"
       ]
     },
     {
@@ -179,12 +186,15 @@
         "Node.js",
         "NestJS",
         "Spring Boot",
+        "JPA",
+        "Hibernate",
+        "Flyway",
         "Flask",
         "Sidekiq",
         "Sequelize",
         "Drizzle ORM",
-        "Hibernate",
         "JWT",
+        "Webhooks HMAC",
         "Stripe API"
       ]
     },
@@ -202,6 +212,15 @@
         "Google Lighthouse",
         "Core Web Vitals",
         "AMP"
+      ]
+    },
+    {
+      "name": "CMS & Content",
+      "keywords": [
+        "Arc XP",
+        "Brightspot",
+        "Headless CMS",
+        "RSS"
       ]
     },
     {
@@ -241,6 +260,7 @@
         "Amazon Bedrock",
         "Amazon Personalize",
         "Docker",
+        "Docker Compose",
         "LocalStack",
         "GitLab CI/CD",
         "CircleCI",

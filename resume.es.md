@@ -12,15 +12,29 @@ Desarrollador fullstack con foco backend y 9 años de experiencia en medios digi
 
 *jul 2025 – Actualidad · Ciudad de México, MX*
 
-Dirijo un equipo de 3 desarrolladores de la plataforma de contenidos digitales, combinando gestión (planeación de proyectos, análisis de requerimientos y diseño de soluciones) con desarrollo activo.
+Dirijo un equipo de 3 desarrolladores de la plataforma de contenidos digitales: lideré la migración del CMS legado (Brightspot, Java 11) a Arc XP y construí el nuevo servicio de guía de programación, combinando gestión (planeación de proyectos, análisis de requerimientos y diseño de soluciones) con desarrollo activo.
 
+- Lideré la migración de la plataforma de contenidos de Brightspot (CMS legado, Java 11) a Arc XP (CMS headless SaaS).
+- Migración de [N servicios] y [N piezas de contenido] sin interrupción del sitio público.
+- Diseñé la arquitectura orientada a eventos (AWS SNS/SQS) que sincroniza en dos direcciones Arc XP y el proveedor de video (MediaStream): al guardar una story se sincronizan metadata y thumbnails, y los videos nuevos se importan automáticamente como stories.
+- Entrega at-least-once con contrato DomainEvent y clave de idempotencia, outbox transaccional y filtros de suscripción por tipo de evento.
+- Webhooks entrantes firmados con HMAC y cada middleware como gateway único hacia su API externa.
+- Volumen sostenido de [X eventos/día] con una latencia de sincronización de [tiempo de sincronización].
+- Diseñé y construí el servicio de guía de programación (EPG) con Spring Boot 4, Java 21, JPA/Hibernate, Flyway y MySQL: fuente única de canales, horarios y programas, consumida por el sitio público y base del EPG Admin.
+- Completé la migración de datos desde el CMS legado y retiré la sincronización heredada (cierre: noviembre 2026).
+- Implementé auditoría e historial de versiones: revisiones, restauración, control de concurrencia optimista, registro del editor responsable y retención configurable.
 - Diseñé y construí en solitario, en ~3 semanas, 2 middleware que centralizan la integración con 2 proveedores externos de servicios, encapsulando credenciales y complejidad de comunicación, sobre una nueva arquitectura de microservicios: NestJS, Drizzle, Docker, bus de eventos AWS SNS/SQS, despliegue en Fargate y patrones de idempotencia, outbox y caché resiliente.
+- Diseñé los pipelines de CI/CD en GitLab de los 2 middleware, de una aplicación de captura de eventos expuesta en Lambda y del EPG Admin (el nuevo administrador de contenidos), todos integrados vía APIs.
 - Descompongo requerimientos complejos en tareas simples y ejecutables, y defino la planeación de los proyectos del equipo.
 - Garantizo la calidad y seguridad del código mediante revisiones, actualización de versiones, automatización de tareas y pruebas de concepto.
+- Establecí gobierno de arquitectura entre repositorios: ADRs y convenciones transversales para el contrato de API, cambios en lockstep entre servicios hermanos y base de datos compartida con prefijos y ledger de migraciones por aplicación.
+- Base de conocimiento de Arc XP construida a partir de los tickets de soporte con el proveedor.
+- Impulsé la ingeniería asistida por IA en el equipo: sistema de code review asíncrono entre agentes de IA (apertura, atención y verificación de hallazgos), skills y flujos compartidos entre Claude Code, Codex y Kiro, y un grafo de conocimiento del código del ecosistema para navegación y análisis.
 - Coordino iniciativas de SEO, integración de servicios de terceros, construcción de módulos y optimización de servicios de contenido configurable.
-- Diseñé los pipelines de CI/CD en GitLab de los 2 middleware, de una aplicación de captura de eventos expuesta en Lambda y del nuevo administrador de contenidos, todos integrados vía APIs.
+- Dejé el ecosistema completo levantable en local con un solo comando (Docker Compose + LocalStack: SNS, SQS, S3, Secrets Manager; MySQL compartido) e implementé un mock propio de la API de MediaStream, que el proveedor no ofrece en sandbox.
 - Construí por iniciativa propia herramientas internas para el equipo: registro de métricas de GitHub, recolectores de métricas de Google Lighthouse y CrUX (Chrome UX Report), detección de cambios de deploy en servidores de prueba, validación automática de páginas AMP y limpieza de bundles con recursos sin uso.
-- **Stack:** Java, JavaScript, TypeScript, NestJS, Drizzle ORM, Docker, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Amazon Bedrock, GitLab CI/CD, LocalStack, CSS
+- Automaticé la capacitación: un pipeline genera videos de entrenamiento narrados por IA a partir de la aplicación real (Puppeteer, TTS, FFmpeg).
+- **Stack:** Arc XP, Java, Java 21, JavaScript, TypeScript, Spring Boot, JPA/Hibernate, Flyway, MySQL, Amazon RDS, NestJS, Drizzle ORM, Docker, Docker Compose, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Webhooks HMAC, Amazon Bedrock, Puppeteer, FFmpeg, GitLab CI/CD, LocalStack, CSS
 
 ### Líder de Desarrollo · Fullstack — TV Azteca
 
@@ -102,10 +116,11 @@ Ejecución de soluciones tecnológicas en cada ciclo de desarrollo, planificadas
 ## Habilidades
 
 - **Lenguajes:** JavaScript, TypeScript, Ruby, Python, Java, Kotlin
-- **Backend:** Ruby on Rails, Node.js, NestJS, Spring Boot, Flask, Sidekiq, Sequelize, Drizzle ORM, Hibernate, JWT, Stripe API
+- **Backend:** Ruby on Rails, Node.js, NestJS, Spring Boot, JPA, Hibernate, Flyway, Flask, Sidekiq, Sequelize, Drizzle ORM, JWT, Webhooks HMAC, Stripe API
 - **Frontend:** React, Next.js, jQuery, SASS, CSS, Handlebars, Material Design, SEO, Google Lighthouse, Core Web Vitals, AMP
+- **CMS y contenido:** Arc XP, Brightspot, Headless CMS, RSS
 - **Bases de datos:** PostgreSQL, MySQL, SQL Server, DynamoDB, OpenSearch, Oracle
-- **Cloud y DevOps:** AWS, AWS Lambda, API Gateway, SQS, SNS, EventBridge, ECS, ECR, Fargate, S3, EC2, ElastiCache, Redis, RDS, Secrets Manager, Parameter Store, CloudWatch, CodePipeline, CodeBuild, Elastic Beanstalk, Amazon Bedrock, Amazon Personalize, Docker, LocalStack, GitLab CI/CD, CircleCI, CI/CD, Git, GitHub
+- **Cloud y DevOps:** AWS, AWS Lambda, API Gateway, SQS, SNS, EventBridge, ECS, ECR, Fargate, S3, EC2, ElastiCache, Redis, RDS, Secrets Manager, Parameter Store, CloudWatch, CodePipeline, CodeBuild, Elastic Beanstalk, Amazon Bedrock, Amazon Personalize, Docker, Docker Compose, LocalStack, GitLab CI/CD, CircleCI, CI/CD, Git, GitHub
 
 ## Educación
 
