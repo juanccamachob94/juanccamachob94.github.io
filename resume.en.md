@@ -34,7 +34,7 @@ I lead a team of 3 developers on the digital content platform: I led the migrati
 - Made the whole ecosystem bootable locally with a single command (Docker Compose + LocalStack: SNS, SQS, S3, Secrets Manager; shared MySQL) and built an in-house mock of the MediaStream API, which the vendor does not offer as a sandbox.
 - Built internal team tooling on my own initiative: GitHub metrics tracking, Google Lighthouse and CrUX (Chrome UX Report) metrics collectors, deploy-change detection on staging servers, automated AMP page validation, and bundle cleanup of unused resources.
 - Automated onboarding: a pipeline generates AI-narrated training videos straight from the real application (Puppeteer, TTS, FFmpeg).
-- **Stack:** Arc XP, Java, Java 21, JavaScript, TypeScript, Spring Boot, JPA/Hibernate, Flyway, MySQL, Amazon RDS, NestJS, Drizzle ORM, Docker, Docker Compose, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Webhooks HMAC, Amazon Bedrock, Puppeteer, FFmpeg, GitLab CI/CD, LocalStack, CSS
+- **Stack:** Arc XP, Java 21, JavaScript, TypeScript, Spring Boot, JPA/Hibernate, Flyway, MySQL, Amazon RDS, NestJS, Drizzle ORM, Docker, Docker Compose, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Webhooks HMAC, Amazon Bedrock, Puppeteer, FFmpeg, GitLab CI/CD, LocalStack, CSS
 
 ### Development Lead · Full Stack Developer — TV Azteca
 

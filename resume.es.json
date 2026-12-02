@@ -48,7 +48,7 @@
         "Dejé el ecosistema completo levantable en local con un solo comando (Docker Compose + LocalStack: SNS, SQS, S3, Secrets Manager; MySQL compartido) e implementé un mock propio de la API de MediaStream, que el proveedor no ofrece en sandbox.",
         "Construí por iniciativa propia herramientas internas para el equipo: registro de métricas de GitHub, recolectores de métricas de Google Lighthouse y CrUX (Chrome UX Report), detección de cambios de deploy en servidores de prueba, validación automática de páginas AMP y limpieza de bundles con recursos sin uso.",
         "Automaticé la capacitación: un pipeline genera videos de entrenamiento narrados por IA a partir de la aplicación real (Puppeteer, TTS, FFmpeg).",
-        "Stack: Arc XP, Java, Java 21, JavaScript, TypeScript, Spring Boot, JPA/Hibernate, Flyway, MySQL, Amazon RDS, NestJS, Drizzle ORM, Docker, Docker Compose, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Webhooks HMAC, Amazon Bedrock, Puppeteer, FFmpeg, GitLab CI/CD, LocalStack, CSS"
+        "Stack: Arc XP, Java 21, JavaScript, TypeScript, Spring Boot, JPA/Hibernate, Flyway, MySQL, Amazon RDS, NestJS, Drizzle ORM, Docker, Docker Compose, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Webhooks HMAC, Amazon Bedrock, Puppeteer, FFmpeg, GitLab CI/CD, LocalStack, CSS"
       ]
     },
     {
