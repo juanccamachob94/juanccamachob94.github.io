@@ -1,10 +1,10 @@
 # Juan Camilo Camacho Beltrán
 
-**Desarrollador Fullstack Senior (foco Backend) · Remoto, híbrido o presencial**
+**Desarrollador Fullstack Senior (foco Backend)**
 
 juanccamachob94@gmail.com · +52 55 2128 9258 · https://juanccamachob94.github.io/ · https://github.com/juanccamachob94 · https://www.linkedin.com/in/juanccamachob94/
 
-Desarrollador fullstack con foco backend y 9 años de experiencia en medios digitales y fintech, hoy Gerente de Desarrollo liderando un equipo sin dejar de programar. Diseño arquitecturas de microservicios (NestJS, Docker, AWS) y he construido desde plataformas de contenido de alto tráfico hasta sistemas de inversión regulados en Ruby on Rails. Abierto a posiciones full-time en modalidad remota, híbrida o presencial.
+Desarrollador fullstack con foco backend y 9 años de experiencia en medios digitales y fintech, hoy Gerente de Desarrollo liderando un equipo sin dejar de programar. Diseño arquitecturas de microservicios (NestJS, Docker, AWS) y he construido desde plataformas de contenido de alto tráfico hasta sistemas de inversión regulados en Ruby on Rails.
 
 ## Experiencia
 

@@ -1,10 +1,10 @@
 # Juan Camilo Camacho Beltrán
 
-**Senior Full Stack Developer (Backend-focused) · Remote, Hybrid or On-site**
+**Senior Full Stack Developer (Backend-focused)**
 
 juanccamachob94@gmail.com · +52 55 2128 9258 · https://juanccamachob94.github.io/ · https://github.com/juanccamachob94 · https://www.linkedin.com/in/juanccamachob94/
 
-Full stack developer with a backend focus and 9 years of experience in digital media and fintech, now a Development Manager who still ships code. I design microservices architectures (NestJS, Docker, AWS) and have built everything from high-traffic content platforms to regulated investment systems in Ruby on Rails. Open to full-time positions in remote, hybrid, or on-site arrangements.
+Full stack developer with a backend focus and 9 years of experience in digital media and fintech, now a Development Manager who still ships code. I design microservices architectures (NestJS, Docker, AWS) and have built everything from high-traffic content platforms to regulated investment systems in Ruby on Rails.
 
 ## Experience
 
