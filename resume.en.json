@@ -196,6 +196,13 @@
       ]
     },
     {
+      "name": "Messaging & APIs",
+      "keywords": [
+        "GraphQL",
+        "Apache Kafka"
+      ]
+    },
+    {
       "name": "Frontend",
       "keywords": [
         "React",
