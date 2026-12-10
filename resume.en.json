@@ -199,7 +199,8 @@
       "name": "Messaging & APIs",
       "keywords": [
         "GraphQL",
-        "Apache Kafka"
+        "Apache Kafka",
+        "Socket.IO"
       ]
     },
     {

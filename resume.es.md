@@ -113,7 +113,7 @@ Ejecución de soluciones tecnológicas en cada ciclo de desarrollo, planificadas
 
 - **Lenguajes:** JavaScript, TypeScript, Ruby, Python, Java, Kotlin
 - **Backend:** Ruby on Rails, Node.js, NestJS, Spring Boot, JPA, Hibernate, Flyway, Flask, Sidekiq, Sequelize, Drizzle ORM, JWT, Stripe API
-- **Mensajería y APIs:** GraphQL, Apache Kafka
+- **Mensajería y APIs:** GraphQL, Apache Kafka, Socket.IO
 - **Frontend:** React, Next.js, jQuery, SASS, CSS, Handlebars, Material Design, SEO, Google Lighthouse, Core Web Vitals, AMP
 - **CMS y contenido:** Arc XP, Brightspot, Headless CMS, RSS
 - **Bases de datos:** PostgreSQL, MySQL, SQL Server, DynamoDB, OpenSearch, Oracle

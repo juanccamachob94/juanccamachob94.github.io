@@ -113,7 +113,7 @@ Delivered technology solutions across development cycles, planned under a hybrid
 
 - **Languages:** JavaScript, TypeScript, Ruby, Python, Java, Kotlin
 - **Backend:** Ruby on Rails, Node.js, NestJS, Spring Boot, JPA, Hibernate, Flyway, Flask, Sidekiq, Sequelize, Drizzle ORM, JWT, Stripe API
-- **Messaging & APIs:** GraphQL, Apache Kafka
+- **Messaging & APIs:** GraphQL, Apache Kafka, Socket.IO
 - **Frontend:** React, Next.js, jQuery, SASS, CSS, Handlebars, Material Design, SEO, Google Lighthouse, Core Web Vitals, AMP
 - **CMS & Content:** Arc XP, Brightspot, Headless CMS, RSS
 - **Databases:** PostgreSQL, MySQL, SQL Server, DynamoDB, OpenSearch, Oracle
