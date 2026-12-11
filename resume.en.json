@@ -236,7 +236,8 @@
         "SQL Server",
         "DynamoDB",
         "OpenSearch",
-        "Oracle"
+        "Oracle",
+        "PL/SQL"
       ]
     },
     {

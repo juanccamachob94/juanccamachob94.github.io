@@ -116,7 +116,7 @@ Ejecución de soluciones tecnológicas en cada ciclo de desarrollo, planificadas
 - **Mensajería y APIs:** GraphQL, Apache Kafka, Socket.IO
 - **Frontend:** React, Next.js, jQuery, SASS, CSS, Handlebars, Material Design, SEO, Google Lighthouse, Core Web Vitals, AMP
 - **CMS y contenido:** Arc XP, Brightspot, Headless CMS, RSS
-- **Bases de datos:** PostgreSQL, MySQL, SQL Server, DynamoDB, OpenSearch, Oracle
+- **Bases de datos:** PostgreSQL, MySQL, SQL Server, DynamoDB, OpenSearch, Oracle, PL/SQL
 - **Cloud y DevOps:** AWS, AWS Lambda, API Gateway, SQS, SNS, EventBridge, ECS, ECR, Fargate, S3, EC2, ElastiCache, Redis, RDS, Secrets Manager, Parameter Store, CloudWatch, CodePipeline, CodeBuild, Elastic Beanstalk, Amazon Bedrock, Amazon Personalize, Docker, Docker Compose, LocalStack, GitLab CI/CD, CircleCI, CI/CD, Git, GitHub
 - **Herramientas:** Postman, Hoppscotch
 
