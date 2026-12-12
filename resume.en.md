@@ -23,14 +23,16 @@ Lead a team of 3 developers on TV Azteca's digital content platform, combining m
 - Designed and built the electronic program guide (EPG) service with Spring Boot 4, Java 21, JPA/Hibernate, Flyway, and MySQL: a single source of truth for channels, schedules, and programs for the public site and its admin.
 - Completed the data migration from the legacy CMS and retired the previous sync (November 2026).
 - Auditing and version history: revisions, restore, optimistic concurrency, editor attribution, and configurable retention.
+- Designed and built Sintonio, a deterministic virtual assistant for the EPG admin (Spring Boot, React): custom BM25 search with Spanish text normalization, clarifying questions, guided flows, and an automated evaluation set.
 - Designed the GitLab CI/CD pipelines for the 2 middleware services and the EPG service (a shared structure), for a Lambda-exposed event-capture application, and for the new content admin.
 - Established cross-repository architecture governance: ADRs, a shared API contract, lockstep changes across sibling services, and a shared MySQL database with per-application prefixes and migration ledger.
 - Drove AI-assisted engineering across the team: asynchronous code reviews between AI agents, shared workflows for Claude Code, Codex, and Kiro, and a knowledge graph of the codebase.
+- Reusable agent skills for Claude Code and Kiro: a three-step AI code review workflow (open, attend, verify) and Jira story generation from real branch diffs.
 - Made the whole ecosystem bootable locally with a single command (Docker Compose + LocalStack) and built a mock of the MediaStream API, since the provider offers no sandbox.
 - Own the team's project planning, breaking down complex requirements into simple, actionable tasks, and coordinate SEO initiatives and third-party integrations.
 - Safeguard code quality and security through code reviews, dependency upgrades, task automation, and proofs of concept.
 - Built internal tooling on my own initiative: GitHub metrics tracking, Lighthouse and CrUX collectors, detection of deployed changes on staging, automated AMP validation, cleanup of unused bundle resources, and AI-narrated training videos generated from the real application (Puppeteer, TTS, FFmpeg).
-- **Stack:** Arc XP, TypeScript, NestJS, Drizzle ORM, Java 21, Spring Boot, JPA/Hibernate, Flyway, MySQL, Docker, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, AWS Lambda, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Amazon Bedrock, GitLab CI/CD, LocalStack
+- **Stack:** Arc XP, TypeScript, NestJS, Drizzle ORM, Java 21, Spring Boot, JPA/Hibernate, Flyway, MySQL, React, BM25, Docker, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, AWS Lambda, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, GitLab CI/CD, LocalStack, Claude Code, Kiro, Agent Skills
 
 ### Development Lead · Full Stack Developer — TV Azteca
 
@@ -117,7 +119,8 @@ Delivered technology solutions across development cycles, planned under a hybrid
 - **Frontend:** React, Next.js, jQuery, SASS, CSS, Handlebars, Material Design, SEO, Google Lighthouse, Core Web Vitals, AMP
 - **CMS & Content:** Arc XP, Brightspot, Headless CMS, RSS
 - **Databases:** PostgreSQL, MySQL, SQL Server, DynamoDB, OpenSearch, Oracle, PL/SQL
-- **Cloud & DevOps:** AWS, AWS Lambda, API Gateway, SQS, SNS, EventBridge, ECS, ECR, Fargate, S3, EC2, ElastiCache, Redis, RDS, Secrets Manager, Parameter Store, CloudWatch, CodePipeline, CodeBuild, Elastic Beanstalk, Amazon Bedrock, Amazon Personalize, Docker, Docker Compose, LocalStack, GitLab CI/CD, CircleCI, CI/CD, Git, GitHub
+- **Cloud & DevOps:** AWS, AWS Lambda, API Gateway, SQS, SNS, EventBridge, ECS, ECR, Fargate, S3, EC2, ElastiCache, Redis, RDS, Secrets Manager, Parameter Store, CloudWatch, CodePipeline, CodeBuild, Elastic Beanstalk, Amazon Personalize, Docker, Docker Compose, LocalStack, GitLab CI/CD, CircleCI, CI/CD, Git, GitHub
+- **AI:** Claude Code, Kiro, Agent Skills, AI code review, Prompt engineering, Amazon Bedrock, Whisper
 - **Tools:** Postman, Hoppscotch
 
 ## Education

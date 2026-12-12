@@ -23,14 +23,16 @@ Dirijo un equipo de 3 desarrolladores de la plataforma de contenidos digitales d
 - Diseñé y construí el servicio de guía de programación (EPG) con Spring Boot 4, Java 21, JPA/Hibernate, Flyway y MySQL: fuente única de canales, horarios y programas para el sitio público y su administrador.
 - Completé la migración de datos desde el CMS legado y retiré la sincronización anterior (noviembre 2026).
 - Auditoría e historial de versiones: revisiones, restauración, concurrencia optimista, registro del editor y retención configurable.
+- Diseñé y construí Sintonio, un asistente virtual determinista para el administrador del EPG (Spring Boot, React): búsqueda BM25 propia con normalización de texto en español, preguntas de aclaración, recorridos guiados y un conjunto de evaluación automatizado.
 - Diseñé los pipelines de GitLab CI/CD de los 2 middlewares y del servicio EPG (una estructura compartida), de una aplicación de captura de eventos expuesta vía Lambda y del nuevo administrador de contenidos.
 - Establecí el gobierno de arquitectura entre repositorios: ADRs, contrato de API compartido, cambios en lockstep entre servicios hermanos y base de datos MySQL compartida con prefijos y ledger de migraciones por aplicación.
 - Impulsé la ingeniería asistida por IA en el equipo: code reviews asíncronos entre agentes de IA, flujos compartidos para Claude Code, Codex y Kiro, y un grafo de conocimiento del código.
+- Skills de agente reutilizables para Claude Code y Kiro: un flujo de code review con IA en tres pasos (abrir, atender, verificar) y generación de historias de Jira a partir del diff real de cada rama.
 - Hice que todo el ecosistema se levante localmente con un solo comando (Docker Compose + LocalStack) y construí un mock de la API de MediaStream, ya que el proveedor no ofrece sandbox.
 - Defino la planeación del equipo, descomponiendo requerimientos complejos en tareas simples y accionables, y coordino iniciativas de SEO e integraciones con terceros.
 - Garantizo la calidad y seguridad del código mediante code reviews, actualización de dependencias, automatización de tareas y pruebas de concepto.
 - Construí herramientas internas por iniciativa propia: seguimiento de métricas de GitHub, recolectores de Lighthouse y CrUX, detección de cambios desplegados en staging, validación automática de AMP, limpieza de recursos no usados en bundles y videos de capacitación narrados por IA generados desde la aplicación real (Puppeteer, TTS, FFmpeg).
-- **Stack:** Arc XP, TypeScript, NestJS, Drizzle ORM, Java 21, Spring Boot, JPA/Hibernate, Flyway, MySQL, Docker, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, AWS Lambda, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, Amazon Bedrock, GitLab CI/CD, LocalStack
+- **Stack:** Arc XP, TypeScript, NestJS, Drizzle ORM, Java 21, Spring Boot, JPA/Hibernate, Flyway, MySQL, React, BM25, Docker, AWS SNS, AWS SQS, AWS Fargate, Amazon ECS, Amazon ECR, AWS Lambda, ElastiCache (Redis), AWS Secrets Manager, CloudWatch, GitLab CI/CD, LocalStack, Claude Code, Kiro, Agent Skills
 
 ### Líder de Desarrollo · Fullstack — TV Azteca
 
@@ -117,7 +119,8 @@ Ejecución de soluciones tecnológicas en cada ciclo de desarrollo, planificadas
 - **Frontend:** React, Next.js, jQuery, SASS, CSS, Handlebars, Material Design, SEO, Google Lighthouse, Core Web Vitals, AMP
 - **CMS y contenido:** Arc XP, Brightspot, Headless CMS, RSS
 - **Bases de datos:** PostgreSQL, MySQL, SQL Server, DynamoDB, OpenSearch, Oracle, PL/SQL
-- **Cloud y DevOps:** AWS, AWS Lambda, API Gateway, SQS, SNS, EventBridge, ECS, ECR, Fargate, S3, EC2, ElastiCache, Redis, RDS, Secrets Manager, Parameter Store, CloudWatch, CodePipeline, CodeBuild, Elastic Beanstalk, Amazon Bedrock, Amazon Personalize, Docker, Docker Compose, LocalStack, GitLab CI/CD, CircleCI, CI/CD, Git, GitHub
+- **Cloud y DevOps:** AWS, AWS Lambda, API Gateway, SQS, SNS, EventBridge, ECS, ECR, Fargate, S3, EC2, ElastiCache, Redis, RDS, Secrets Manager, Parameter Store, CloudWatch, CodePipeline, CodeBuild, Elastic Beanstalk, Amazon Personalize, Docker, Docker Compose, LocalStack, GitLab CI/CD, CircleCI, CI/CD, Git, GitHub
+- **IA:** Claude Code, Kiro, Agent Skills, AI code review, Prompt engineering, Amazon Bedrock, Whisper
 - **Herramientas:** Postman, Hoppscotch
 
 ## Educación
