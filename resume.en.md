@@ -121,6 +121,7 @@ Delivered technology solutions across development cycles, planned under a hybrid
 - **Databases:** PostgreSQL, MySQL, SQL Server, DynamoDB, OpenSearch, Oracle, PL/SQL
 - **Cloud & DevOps:** AWS, AWS Lambda, API Gateway, SQS, SNS, EventBridge, ECS, ECR, Fargate, S3, EC2, ElastiCache, Redis, RDS, Secrets Manager, Parameter Store, CloudWatch, CodePipeline, CodeBuild, Elastic Beanstalk, Amazon Personalize, Docker, Docker Compose, LocalStack, GitLab CI/CD, CircleCI, CI/CD, Git, GitHub
 - **AI:** Claude Code, Kiro, Agent Skills, AI code review, Prompt engineering, Amazon Bedrock, Whisper
+- **Testing:** JUnit, Mockito, Jest, RSpec
 - **Tools:** Postman, Hoppscotch
 
 ## Education
