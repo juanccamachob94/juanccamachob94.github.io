@@ -293,7 +293,10 @@
         "JUnit",
         "Mockito",
         "Jest",
-        "RSpec"
+        "Vitest",
+        "RSpec",
+        "Capybara",
+        "pytest"
       ]
     },
     {

@@ -121,7 +121,7 @@ Ejecución de soluciones tecnológicas en cada ciclo de desarrollo, planificadas
 - **Bases de datos:** PostgreSQL, MySQL, SQL Server, DynamoDB, OpenSearch, Oracle, PL/SQL
 - **Cloud y DevOps:** AWS, AWS Lambda, API Gateway, SQS, SNS, EventBridge, ECS, ECR, Fargate, S3, EC2, ElastiCache, Redis, RDS, Secrets Manager, Parameter Store, CloudWatch, CodePipeline, CodeBuild, Elastic Beanstalk, Amazon Personalize, Docker, Docker Compose, LocalStack, GitLab CI/CD, CircleCI, CI/CD, Git, GitHub
 - **IA:** Claude Code, Kiro, Agent Skills, AI code review, Prompt engineering, Amazon Bedrock, Whisper
-- **Pruebas:** JUnit, Mockito, Jest, RSpec
+- **Pruebas:** JUnit, Mockito, Jest, Vitest, RSpec, Capybara, pytest
 - **Herramientas:** Postman, Hoppscotch
 
 ## Educación
