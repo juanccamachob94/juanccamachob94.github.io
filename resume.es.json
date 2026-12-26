@@ -319,6 +319,19 @@
   ],
   "projects": [
     {
+      "name": "MiniTienda — Plataforma de microservicios para gestión de pedidos e inventario",
+      "description": "Proyecto personal de arquitectura de microservicios para una tienda, con servicios en Java 21 y Spring Boot 4 para pedidos e inventario sobre Oracle Database 23ai. Implementé el servicio de pedidos con API REST, persistencia JPA/Hibernate, reglas de negocio en PL/SQL y mensajería asíncrona con Apache Kafka usando Transactional Outbox, consumidores idempotentes, reintentos y Dead Letter Topics. Incluye migraciones con Flyway, pruebas unitarias y de integración con JUnit 5, Mockito, AssertJ y Testcontainers (Oracle y Kafka reales), y orquestación local con Docker Compose.",
+      "keywords": [
+        "Java 21",
+        "Spring Boot 4",
+        "Apache Kafka",
+        "Transactional Outbox",
+        "Oracle Database 23ai",
+        "PL/SQL",
+        "Testcontainers"
+      ]
+    },
+    {
       "name": "Sommos",
       "description": "Plataforma para la venta y distribución de alimentos sustentables: servicios expuestos vía API con autenticación JWT para la gestión de clientes y de sus tarjetas como método de pago, y CI/CD sobre AWS Elastic Beanstalk.",
       "keywords": [
